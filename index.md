@@ -1,6 +1,6 @@
 # Diseño de interfaces web
 
-> Nombre y apellidos del alumno  
+> Isabel Mónica Martínez López 
 > IES El Grao - Curso 2026-2027
 
 ## Unidades didácticas
