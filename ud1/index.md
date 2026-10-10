@@ -9,3 +9,5 @@
 * [Actividad A1.Definición de la aplicación](./Actividades/A1.Definicion-de-la-aplicacion.html)
 
 * [Actividad A2.Vistas de la aplicación](./Actividades/A2.Vistas-de-la-aplicacion.html)
+
+* [Actividad A3.Style tile](./Actividades/A3.Style-tile.html)
