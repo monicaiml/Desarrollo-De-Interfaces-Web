@@ -13,3 +13,5 @@
 * [Actividad A3.Style tile](./Actividades/A3.Style-tile.html)
 
 * [Actividad A4.Componentes con Figma](./Actividades/A4.Componentes-con-Figma.html)
+
+* [Actividad A5.Mockups con Figma](./Actividades/A5.Mockups-con-Figma.html)
