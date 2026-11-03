@@ -1,0 +1,12 @@
+li[id^="a200"],
+li[id="a2010"] {
+    text-decoration: underline;
+}
+
+h2:hover {
+    background-color: chartreuse;
+}
+
+li::after {
+    content: " (" attr(class) ")";
+}
