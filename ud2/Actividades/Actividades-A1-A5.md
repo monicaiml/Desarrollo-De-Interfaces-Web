@@ -2,12 +2,12 @@
 layout: default
 ---
 
-# Actividades A1-A5. CSS
 
+# Actividades A1-A5. CSS
 
 ## A1. Sintaxis CSS
 
-En este primer ejercicio he practicado la sintaxis básica de CSS.
+En este primer ejercicio he practicado la sintaxis básica de CSS y he aprendido cómo se organizan las reglas para aplicar estilos a una página web.
 
 Una regla CSS está formada por un selector y un bloque de declaraciones. Cada declaración indica qué propiedad queremos modificar y qué valor queremos darle.
 
@@ -24,7 +24,18 @@ En este caso, el selector `p` selecciona todos los párrafos. Las declaraciones 
 
 También he utilizado una regla `@media` para cambiar el tamaño de letra cuando la pantalla tiene un ancho máximo de 600 píxeles.
 
-En este ejercicio he identificado los siguientes conceptos:
+### Tabla de sintaxis CSS
+
+Según la sintaxis CSS, he completado la tabla con los siguientes ejemplos:
+
+| Sintaxis CSS | Ejemplo |
+|---|---|
+| Declaración | `color: green;` |
+| Conjunto de reglas | `p { color: green; font-size: 18px; }` |
+| Selector | `p` |
+| At-rule | `@media (max-width: 600px) { p { font-size: 16px; } }` |
+
+Con estos ejemplos he identificado los cuatro elementos principales:
 
 - **Selector:** indica a qué elementos se aplica el estilo.
 - **Declaración:** está formada por una propiedad y un valor.
@@ -39,17 +50,49 @@ En este ejercicio he identificado los siguientes conceptos:
 
 ## A2. Formas de aplicar CSS
 
-En este ejercicio he comprobado las tres formas principales de aplicar CSS a una página HTML:
+En este ejercicio he trabajado las tres formas principales de aplicar CSS a una página HTML: en línea, interno y externo. He comprobado cómo se aplican los estilos cuando varias reglas afectan al mismo elemento.
 
-- **CSS en línea:** se escribe directamente en el atributo `style` de un elemento HTML.
-- **CSS interno:** se escribe dentro de la etiqueta `<style>` en el documento HTML.
-- **CSS externo:** se escribe en un archivo independiente con extensión `.css`, que se enlaza desde el HTML.
+### Ejercicio 1. Tabla de las tres formas de aplicar CSS
 
-He utilizado las tres formas para comprobar qué estilo se muestra cuando varias reglas afectan al mismo elemento.
+He completado la tabla indicando las tres formas de aplicar CSS y cuál tiene mayor prioridad en cada comparación.
 
-En el ejemplo, el párrafo que tiene el estilo interno aparece en verde, mientras que el que tiene el estilo en línea aparece en rojo.
+| Las 3 formas de aplicar CSS son… | Mayor prioridad entre... | Resultado |
+|---|---|---|
+| 1. CSS en línea | 1 vs. 2 | 1. CSS en línea |
+| 2. CSS interno | 1 vs. 3 | 1. CSS en línea |
+| 3. CSS externo | 2 vs. 3 | Depende del orden en el documento |
 
-Esto me ha permitido comprobar que, en este caso, el estilo en línea tiene prioridad sobre el interno y el externo, y que el interno tiene prioridad sobre el externo cuando las demás condiciones son iguales.
+El CSS en línea tiene prioridad sobre las hojas de estilo internas y externas cuando las declaraciones son normales. Entre las hojas internas y externas, si las reglas tienen la misma importancia y especificidad, se aplica la que aparece después en el documento.
+
+### Ejercicio 2. Ejemplo práctico
+
+Para comprobar lo anterior he utilizado un ejemplo con las tres formas de aplicar CSS sobre un mismo párrafo.
+
+En el archivo CSS externo he establecido el color azul:
+
+```css
+p {
+    color: blue;
+}
+```
+
+En la hoja de estilo interna he establecido el color verde:
+
+```css
+p {
+    color: green;
+}
+```
+
+Por último, en el propio párrafo he añadido un estilo en línea con el color rojo:
+
+```html
+<p style="color: red;">Ejemplo de prioridad CSS</p>
+```
+
+Al visualizar la página en el navegador, el párrafo aparece en rojo porque el estilo en línea tiene prioridad sobre las otras dos declaraciones normales.
+
+Con este ejercicio he podido comprobar cómo funcionan las distintas formas de aplicar CSS y cómo influye el orden de las reglas en el resultado final.
 
 ### Captura del ejercicio
 
@@ -59,28 +102,37 @@ Esto me ha permitido comprobar que, en este caso, el estilo en línea tiene prio
 
 ## A3. Herencia CSS
 
+### Ejercicio 1. Propiedades heredadas
+
 En este ejercicio he trabajado la herencia en CSS.
 
 La herencia permite que algunas propiedades de un elemento padre se transmitan a sus elementos hijos.
 
-He utilizado un contenedor con un tamaño de letra de 24 píxeles y un borde verde.
-
-He comprobado que el tamaño de letra se hereda en los párrafos que están dentro del contenedor, pero el borde no se hereda.
-
-También he consultado la documentación de MDN para comprobar estas propiedades:
+He consultado la documentación de MDN para comprobar estas propiedades:
 
 - `font-size`: es una propiedad heredable.
 - `border-color`: no es una propiedad heredable.
 
-### Capturas del ejercicio
+**Fuentes consultadas:**
 
-**Comprobación de la propiedad font-size en MDN:**
+- [MDN - font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-size)
+- [MDN - border-color](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Properties/border-color)
+
+**Capturas de la documentación de MDN:**
+
+**Comprobación de la propiedad font-size:**
 
 <img src="../Ejemplos/A3/font-size.png" alt="Documentación de MDN sobre la herencia de font-size" width="600">
 
-**Comprobación de la propiedad border-color en MDN:**
+**Comprobación de la propiedad border-color:**
 
 <img src="../Ejemplos/A3/border-color.png" alt="Documentación de MDN sobre la herencia de border-color" width="600">
+
+### Ejercicio 2. Ejemplo práctico de herencia
+
+Para comprobarlo, he creado un ejemplo con un contenedor que tiene un tamaño de letra de 24 píxeles y un borde verde. Dentro he añadido elementos hijos para observar cómo se comportan las propiedades.
+
+He comprobado que el tamaño de letra se hereda en los párrafos que están dentro del contenedor, pero el borde no se hereda. Esto demuestra la diferencia entre una propiedad heredada y otra que no lo es.
 
 **Resultado del ejemplo en el navegador:**
 
@@ -155,7 +207,7 @@ El párrafo tiene una declaración en línea de color rojo, pero la regla intern
 
 Las declaraciones con `!important` tienen prioridad sobre las declaraciones normales, incluso cuando estas últimas están escritas en línea.
 
-### E2. Selectores CSS
+### E2. Selectores CSS 
 
 **Respuesta correcta: a) `* { background-color: red; }`.**
 
@@ -186,4 +238,3 @@ Por tanto, gana la declaración verde. El estilo azul del título no afecta al p
 El contenedor tiene el color salmón, pero esa propiedad se heredaría. La regla interna `p { color: green; }` se aplica directamente al párrafo, por lo que prevalece sobre el color heredado.
 
 No se han proporcionado los tres archivos CSS externos del enunciado, por lo que no es posible comprobar si contienen otras reglas que puedan cambiar el resultado.
-
