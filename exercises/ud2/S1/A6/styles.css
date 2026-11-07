@@ -1,0 +1,219 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Apartado 2. Posicionamiento relativo */
+.relative-example {
+    padding: 20px;
+    border: 2px solid #333;
+}
+
+.box {
+    width: 150px;
+    height: 80px;
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid #333;
+}
+
+.box-1 {
+    background-color: lightcoral;
+}
+
+.box-2 {
+    background-color: lightblue;
+    position: relative;
+    top: 30px;
+    left: 40px;
+}
+
+.box-3 {
+    background-color: lightgreen;
+}
+
+/* Apartado 3. Posicionamiento absoluto */
+.absolute-example {
+    margin-top: 40px;
+}
+
+.absolute-container {
+   position: relative;
+    width: 500px;
+    height: 300px;
+    border: 2px solid #333;
+    background-color: #f2f2f2;
+}
+
+.absolute-box {
+    width: 120px;
+    height: 70px;
+    padding: 10px;
+    border: 2px solid #333;
+    position: absolute;
+}
+
+.box-a {
+    background-color: lightcoral;
+    top: 20px;
+    left: 20px;
+}
+
+.box-b {
+    background-color: lightblue;
+    top: 100px;
+    left: 180px;
+}
+
+.box-c {
+    background-color: lightgreen;
+    bottom: 20px;
+    right: 20px;
+}
+
+/* Apartado 4. Posicionamiento sticky y fixed */
+.sticky-fixed-example {
+    margin-top: 40px;
+    min-height: 800px;
+}
+
+.sticky-menu {
+    position: sticky;
+    top: 0;
+    padding: 15px;
+    background-color: #6B8E6B;
+    color: white;
+    z-index: 10;
+}
+
+.scroll-content {
+    padding: 20px;
+    line-height: 2;
+}
+
+.fixed-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    background-color: #3F5F45;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Apartado 5. Z-index y contextos de apilamiento */
+.zindex-example {
+    margin-top: 40px;
+}
+
+.stack-container {
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+}
+
+.parent-box {
+    position: relative;
+    width: 220px;
+    height: 180px;
+    padding: 10px;
+    border: 2px solid #333;
+}
+
+.parent-one {
+    background-color: lightblue;
+    z-index: 1;
+}
+
+.parent-two {
+    background-color: lightgreen;
+    z-index: 2;
+}
+
+.child-box {
+    position: absolute;
+    width: 170px;
+    height: 90px;
+    padding: 8px;
+    border: 2px solid #333;
+}
+
+.child-one {
+    background-color: lightcoral;
+    top: 70px;
+    left: 120px;
+    z-index: 9999;
+}
+
+.child-two {
+    background-color: khaki;
+    top: 100px;
+    left: -30px;
+    z-index: 10;
+}
+
+/* Apartado 6. Float y clear */
+.float-example {
+    margin-top: 40px;
+}
+
+.float-content {
+    padding: 20px;
+    border: 2px solid #333;
+    overflow: auto;
+    line-height: 1.6;
+}
+
+.float-content img {
+    float: left;
+    width: 150px;
+    height: 150px;
+    margin: 0 15px 10px 0;
+}
+
+.clear-content {
+    clear: both;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #D9D9D9;
+}
+
+/* Apartado 5.1. Superposición de cajas */
+.zindex-boxes {
+    position: relative;
+    height: 220px;
+    margin: 20px 0;
+}
+
+.zbox {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    border: 2px solid #333;
+    box-sizing: border-box;
+}
+
+.zbox-one {
+    background-color: lightcoral;
+    top: 20px;
+    left: 20px;
+    z-index: 4;
+}
+
+.zbox-two {
+    background-color: lightblue;
+    top: 40px;
+    left: 80px;
+    z-index: 3;
+}
+
+.zbox-three {
+    background-color: lightgreen;
+    top: 60px;
+    left: 140px;
+    z-index: 2;
+}

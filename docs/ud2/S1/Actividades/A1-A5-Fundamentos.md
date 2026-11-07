@@ -5,6 +5,10 @@ layout: default
 
 # Actividades A1-A5. CSS
 
+## Enlace
+
+El código fuente se encuentra en el directorio [`exercises/ud2/S1/A1-A5/`](../../../../exercises/ud2/S1/A1-A5/).
+
 ## A1. Sintaxis CSS
 
 En este primer ejercicio he practicado la sintaxis básica de CSS y he aprendido cómo se organizan las reglas para aplicar estilos a una página web.
@@ -44,7 +48,7 @@ Con estos ejemplos he identificado los cuatro elementos principales:
 
 ### Captura del ejercicio
 
-<img src="../Ejemplos/A1/A1.png" alt="Resultado del ejercicio A1 sobre la sintaxis CSS" width="600">
+<img src="../../../../exercises/ud2/S1/A1-A5/A1/A1.png" alt="Resultado del ejercicio A1 sobre la sintaxis CSS" width="600">
 
 ---
 
@@ -96,7 +100,7 @@ Con este ejercicio he podido comprobar cómo funcionan las distintas formas de a
 
 ### Captura del ejercicio
 
-<img src="../Ejemplos/A2/A2.png" alt="Resultado del ejercicio A2 sobre las formas de aplicar CSS" width="600">
+<img src="../../../../exercises/ud2/S1/A1-A5/A2/A2.png" alt="Resultado del ejercicio A2 sobre las formas de aplicar CSS" width="600">
 
 ---
 
@@ -122,11 +126,11 @@ He consultado la documentación de MDN para comprobar estas propiedades:
 
 **Comprobación de la propiedad font-size:**
 
-<img src="../Ejemplos/A3/font-size.png" alt="Documentación de MDN sobre la herencia de font-size" width="600">
+<img src="../../../../exercises/ud2/S1/A1-A5/A3/font-size.png" alt="Documentación de MDN sobre la herencia de font-size" width="600">
 
 **Comprobación de la propiedad border-color:**
 
-<img src="../Ejemplos/A3/border-color.png" alt="Documentación de MDN sobre la herencia de border-color" width="600">
+<img src="../../../../exercises/ud2/S1/A1-A5/A3/border-color.png" alt="Documentación de MDN sobre la herencia de border-color" width="600">
 
 ### Ejercicio 2. Ejemplo práctico de herencia
 
@@ -136,7 +140,7 @@ He comprobado que el tamaño de letra se hereda en los párrafos que están dent
 
 **Resultado del ejemplo en el navegador:**
 
-<img src="../Ejemplos/A3/ejemplo-herencia.png" alt="Ejemplo práctico de herencia CSS con el tamaño de letra y el borde verde" width="600">
+<img src="../../../../exercises/ud2/S1/A1-A5/A3/ejemplo-herencia.png" alt="Ejemplo práctico de herencia CSS con el tamaño de letra y el borde verde" width="600">
 
 ---
 
@@ -187,11 +191,11 @@ La función `attr(class)` permite mostrar el valor del atributo `class` del elem
 
 **Lista cronológica con los años subrayados y las clases añadidas:**
 
-<img src="../Ejemplos/A4/selectores-lista.png" alt="Lista cronológica con los años subrayados y los continentes al final de cada nombre" width="600">
+<img src="../../../../exercises/ud2/S1/A1-A5/A4/selectores-lista.png" alt="Lista cronológica con los años subrayados y los continentes al final de cada nombre" width="600">
 
 **Efecto de la pseudoclase hover en el título:**
 
-<img src="../Ejemplos/A4/hover-h2.png" alt="Título Lista cronológica con el fondo verde al pasar el ratón" width="600">
+<img src="../../../../exercises/ud2/S1/A1-A5/A4/hover-h2.png" alt="Título Lista cronológica con el fondo verde al pasar el ratón" width="600">
 
 ---
 
