@@ -2,6 +2,11 @@
 
 [← Volver al inicio](../index)
 
-## Actividades
+## Sección 1 (S1)
 
-* [Actividad A1-A5. CSS](./Actividades/Actividades-A1-A5.html)
+- [Actividad A1-A5. Fundamentos CSS](./S1/Actividades/A1-A5-Fundamentos)
+- [Actividad A6. Posicionamiento CSS](./S1/Actividades/A6-Posicionamiento)
+
+## Sección 2 (S2)
+
+- [Actividad A1. Box Model](./S2/Actividades/A1-Box-Model)
