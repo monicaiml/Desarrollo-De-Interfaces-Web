@@ -14,8 +14,8 @@
 
 * [Actividad A4. Componentes con Figma](./Actividades/A4.Componentes-con-Figma.html)
 
-* [Actividad A5. Mockups manuales con Figma](./Actividades/A5.Mockups-manuales-con-Figma.html)
+* [Actividad A5. Mockups manuales de escritorio con Figma](./Actividades/A5.Mockups-manuales-con-Figma.html)
 
-* [Actividad A6. Mockups con Figma AI Agent](./Actividades/A6.Mockups-con-Figma-AI-Agent.html)
+* [Actividad A6. Mockups de escritorio con Figma AI Agent](./Actividades/A6.Mockups-con-Figma-AI-Agent.html)
 
 * [Actividad A7. Mockups móviles con Figma AI Agent](./Actividades/A7.Mockups-mvl-con-Figma-AI-Agent.html)
