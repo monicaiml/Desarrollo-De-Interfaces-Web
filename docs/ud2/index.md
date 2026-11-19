@@ -10,3 +10,5 @@
 ## Sección 2 (S2)
 
 - [Actividad A1. Box Model](./S2/Actividades/A1-Box-Model)
+
+- [Actividad A2. Box-sizing](./S2/Actividades/A2-Box-sizing)
