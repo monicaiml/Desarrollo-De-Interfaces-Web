@@ -1,0 +1,107 @@
+/* 1.1. Dimensiones definidas */
+.dimensiones {
+    width: 300px;
+    height: 150px;
+    background-color: lightblue;
+    border: 2px solid black;
+    box-sizing: border-box;
+}
+
+/* 1.2. El valor auto */
+.altura-auto {
+    width: 300px;
+    height: auto;
+    padding: 20px;
+    border: 2px solid black;
+    background-color: lightblue;
+}
+
+/* 2.1. Ancho máximo */
+.ancho-maximo {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: lightblue;
+}
+/* 2.2. Altura máxima y desbordamiento */
+.altura-maxima {
+    width: 300px;
+    max-height: 150px;
+    padding: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: lightblue;
+    overflow: auto;
+}
+/* 3.1. Ancho mínimo */
+.ancho-minimo {
+    width: 100%;
+    min-width: 200px;
+    padding: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: lightblue;
+}
+/* 3.2. Altura mínima */
+.altura-minima {
+    width: 300px;
+    min-height: 150px;
+    padding: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: lightblue;
+}
+/* 4. Combinación de dimensiones mínimas y máximas */
+.card-dimensiones {
+    width: 80%;
+    min-width: 250px;
+    max-width: 600px;
+    min-height: 150px;
+    padding: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: lightblue;
+}
+/* 5.1. Dimensiones expresadas en porcentajes */
+.contenedor-porcentajes {
+    width: 400px;
+    border: 2px solid black;
+}
+
+.caja-porcentajes {
+    width: 50%;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: lightblue;
+}
+
+/* 5.2. Comparación entre em y rem */
+html {
+    font-size: 16px;
+}
+
+.contenedor-em-rem {
+    font-size: 24px;
+}
+
+.caja-em {
+    width: 10em;
+    padding: 10px;
+    background-color: lightblue;
+}
+
+.caja-rem {
+    width: 10rem;
+    padding: 10px;
+    background-color: lightgreen;
+}
+/* 5.3. Dimensiones relativas al viewport */
+.caja-viewport {
+    width: 50vw;
+    height: 30vh;
+    background-color: lightblue;
+    border: 2px solid black;
+    box-sizing: border-box;
+}

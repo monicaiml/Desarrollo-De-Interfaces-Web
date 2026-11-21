@@ -11,3 +11,4 @@
 
 - [Actividad A1. Box Model](./S2/Actividades/A1-Box-Model)
 - [Actividad A2. Box-sizing](./S2/Actividades/A2-Box-sizing)
+- [Actividad A3. Dimensiones](./S2/Actividades/A3-dimensiones)
