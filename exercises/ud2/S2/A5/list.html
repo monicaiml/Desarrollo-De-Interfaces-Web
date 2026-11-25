@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de clientes - PET-VET</title>
+</head>
+<body>
+
+    <!-- Nivel 0: contenedor general -->
+    <div class="list">
+
+        <!-- Nivel 1: barra superior -->
+        <div class="list__topbar">
+
+            <div class="list__brand">
+                <div class="list__logo">Logo PET-VET</div>
+                <div class="list__brand-name">PET-VET</div>
+            </div>
+
+            <div class="list__actions">
+                <div class="list__notifications">Notificaciones</div>
+                <div class="list__profile">Perfil</div>
+            </div>
+
+        </div>
+
+        <!-- Nivel 1: menú lateral -->
+        <div class="list__sidebar">
+
+            <div class="list__navigation">
+                <div class="list__nav-item">Inicio</div>
+                <div class="list__nav-item">Clientes</div>
+                <div class="list__nav-item">Animales</div>
+                <div class="list__nav-item">Citas</div>
+                <div class="list__nav-item">Veterinarios</div>
+                <div class="list__nav-item">Facturas</div>
+            </div>
+
+        </div>
+
+        <!-- Nivel 1: área principal -->
+        <div class="list__main">
+
+            <!-- Nivel 2: cabecera del listado -->
+            <div class="list__page-header">
+                <div class="list__title">Listado de Clientes</div>
+                <div class="list__add-client">Añadir Cliente</div>
+            </div>
+
+            <!-- Nivel 2: panel de gestión -->
+            <div class="list__management">
+
+                <!-- Nivel 3: búsqueda y filtros -->
+                <div class="list__search-filters">
+                    <input type="text" placeholder="Buscar cliente...">
+
+                    <label for="search-field">Buscar en</label>
+
+                    <select id="search-field">
+                        <option>Todos los campos</option>
+                    </select>
+                </div>
+
+                <!-- Nivel 3: tabla de clientes -->
+                <div class="list__table">
+
+                    <div class="list__table-header">
+                        <div class="list__table-cell">Nombre</div>
+                        <div class="list__table-cell">Teléfono</div>
+                        <div class="list__table-cell">Email</div>
+                        <div class="list__table-cell">Acciones</div>
+                    </div>
+
+                    <!-- Primer cliente -->
+                    <div class="list__table-row">
+                        <div class="list__table-cell">María García</div>
+                        <div class="list__table-cell">612 345 678</div>
+                        <div class="list__table-cell">maria.garcia@email.com</div>
+                        <div class="list__table-cell">Ver · Editar</div>
+                    </div>
+
+                    <!-- Segundo cliente -->
+                    <div class="list__table-row">
+                        <div class="list__table-cell">Carlos López</div>
+                        <div class="list__table-cell">625 157 208</div>
+                        <div class="list__table-cell">carlos.lopez@email.com</div>
+                        <div class="list__table-cell">Ver · Editar</div>
+                    </div>
+
+                    <!-- Tercer cliente -->
+                    <div class="list__table-row">
+                        <div class="list__table-cell">Laura Martínez</div>
+                        <div class="list__table-cell">644 567 890</div>
+                        <div class="list__table-cell">laura.martinez@email.com</div>
+                        <div class="list__table-cell">Ver · Editar</div>
+                    </div>
+
+                </div>
+
+                <!-- Nivel 3: información y paginación -->
+                <div class="list__pagination">
+                    <div class="list__record-count">
+                        3 clientes en esta página
+                    </div>
+
+                    <div class="list__page-controls">
+                        ‹ 1 2 3 4 ›
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
