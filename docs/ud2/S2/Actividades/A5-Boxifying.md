@@ -6,7 +6,7 @@ layout: default
 
 ## 0. Enlace al código fuente
 
-Los cuatro archivos HTML se encuentran en el directorio [`exercises/ud2/S2/A5/`](../../../../exercises/ud2/S2/A5/).
+Los cuatro archivos HTML se encuentran en el directorio `exercises/ud2/S2/A5/` y se pueden consultar en los siguientes enlaces:
 
 - [login.html](../../../../exercises/ud2/S2/A5/login.html)
 - [dashboard.html](../../../../exercises/ud2/S2/A5/dashboard.html)
