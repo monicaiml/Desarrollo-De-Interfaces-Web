@@ -462,5 +462,4 @@ La vista de detalle organiza los datos personales, las mascotas, las citas y el 
     </div>
 </body>
 </html>
-
-
+```
