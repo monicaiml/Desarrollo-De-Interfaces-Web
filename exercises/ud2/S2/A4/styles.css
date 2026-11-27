@@ -1,0 +1,272 @@
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #3F5F45;
+}
+
+/* EJERCICIO 1: DE DISPLAY A FLEXBOX */
+
+.demo {
+    display: block;
+    border: 2px solid #3F5F45;
+    padding: 15px;
+    background-color: #e8f0e8;
+}
+
+.item {
+    display: inline-block;
+    padding: 15px;
+    margin: 5px;
+    border: 1px solid #3F5F45;
+    background-color: #d1e2d1;
+}
+
+/* COMPARACIÓN DE DISPLAY - EJERCICIO 1 */
+
+.demo-block {
+    display: block;
+}
+
+.demo-inline {
+    display: inline;
+}
+
+.demo-inline-block {
+    display: inline-block;
+}
+
+.demo-flex {
+    display: flex;
+}
+
+.demo-inline-flex {
+    display: inline-flex;
+}
+
+/* EJERCICIO 2: FLEX-DIRECTION */
+
+.direction-demo {
+    display: flex;
+    flex-direction: row;
+    min-height: 200px;
+    padding: 15px;
+    border: 2px solid #3F5F45;
+    background-color: #e8f0e8;
+    gap: 10px;
+}
+
+.direction-demo .flex-item {
+    padding: 20px;
+    background-color: #d1e2d1;
+    border: 1px solid #3F5F45;
+}
+
+.direction-column {
+    flex-direction: column;
+}
+/* EJERCICIO 3: DISTRIBUCIÓN Y ALINEACIÓN */
+
+.alignment-demo {
+    display: flex;
+    min-height: 250px;
+    padding: 15px;
+    margin-bottom: 15px;
+    gap: 10px;
+    border: 2px solid #3F5F45;
+    background-color: #e8f0e8;
+}
+
+.alignment-item {
+    width: 80px;
+    padding: 15px;
+    border: 1px solid #3F5F45;
+    background-color: #d1e2d1;
+    text-align: center;
+}
+
+.justify-start {
+    justify-content: flex-start;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-start {
+    align-items: flex-start;
+}
+
+.align-center {
+    align-items: center;
+}
+/* EJERCICIO 4: FLEX-WRAP */
+.wrap-demo {
+    display: flex;
+    width: 400px;
+    padding: 15px;
+    margin-bottom: 20px;
+    gap: 10px;
+    border: 2px solid #3F5F45;
+    background-color: #e8f0e8;
+}
+
+.wrap-item {
+    width: 120px;
+    padding: 15px;
+    border: 1px solid #3F5F45;
+    background-color: #d1e2d1;
+    text-align: center;
+}
+
+.wrap-nowrap {
+    flex-wrap: nowrap;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+/* EJERCICIO 5: FLEX-GROW, FLEX-SHRINK Y FLEX-BASIS */
+.flex-properties-demo {
+    display: flex;
+    width: 600px;
+    margin-bottom: 20px;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid #3F5F45;
+    background-color: #e8f0e8;
+}
+
+.property-item {
+    padding: 15px;
+    border: 1px solid #3F5F45;
+    background-color: #d1e2d1;
+    text-align: center;
+}
+
+.grow-1 { flex-grow: 1; }
+.grow-2 { flex-grow: 2; }
+
+.shrink-1 {
+    flex-shrink: 1;
+    flex-basis: 250px;
+}
+
+.shrink-2 {
+    flex-shrink: 2;
+    flex-basis: 250px;
+}
+
+.shrink-demo {
+    width: 400px;
+}
+
+.basis-small { flex-basis: 100px; }
+.basis-large { flex-basis: 200px; }
+
+/* EJERCICIO 6: ALIGN-CONTENT */
+.content-demo {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    width: 400px;
+    height: 300px;
+    padding: 10px;
+    gap: 10px;
+    border: 2px solid #3F5F45;
+    background-color: #e8f0e8;
+}
+
+.content-item {
+    width: 100px;
+    height: 50px;
+    padding: 15px;
+    border: 1px solid #3F5F45;
+    background-color: #d1e2d1;
+    text-align: center;
+}
+
+.content-start {
+    align-content: flex-start;
+}
+
+.content-between {
+    align-content: space-between;
+}
+/* EJERCICIO 7: ORDER Y ALIGN-SELF */
+.flex-container {
+    display: flex;
+    height: 250px;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px;
+    border: 2px solid #3F5F45;
+    background-color: #e8f0e8;
+}
+
+.flex-container .flex-item {
+    padding: 20px;
+    background-color: #d1e2d1;
+    border: 1px solid #3F5F45;
+}
+
+.flex-container .flex-item:nth-child(1) {
+    order: 2;
+}
+
+.flex-container .flex-item:nth-child(2) {
+    order: 3;
+    align-self: center;
+}
+
+.flex-container .flex-item:nth-child(3) {
+    order: 1;
+}
+
+/* EJERCICIO 8: LAYOUT ADAPTABLE DE CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+.card {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #999;
+    background-color: lightblue;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+

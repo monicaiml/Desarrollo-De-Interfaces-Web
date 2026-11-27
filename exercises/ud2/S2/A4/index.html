@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A4 - Flexbox Layout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>A4. Flexbox Layout</h1>
+        <p>Ejercicios prácticos sobre Flexbox</p>
+    </header>
+
+    <main>
+        <section id="ejercicio1">
+        <h2>1. De display a Flexbox</h2>
+
+        <h3>Display: block</h3>
+            <div class="demo demo-block">
+                <span class="item">HTML</span>
+                <span class="item">CSS</span>
+                <span class="item">JavaScript</span>
+            </div>
+
+        <h3>Display: inline</h3>
+            <p>Antes del contenedor
+            <span class="demo demo-inline">
+            <span class="item">HTML</span>
+            <span class="item">CSS</span>
+            <span class="item">JavaScript</span>
+            </span>después del contenedor</p>
+
+        <h3>Display: inline-block</h3>
+        <div class="demo demo-inline-block">
+            <span class="item">HTML</span>
+            <span class="item">CSS</span>
+            <span class="item">JavaScript</span>
+        </div>
+
+        <h3>Display: flex</h3>
+        <div class="demo demo-flex">
+            <span class="item">HTML</span>
+            <span class="item">CSS</span>
+            <span class="item">JavaScript</span>
+        </div>
+
+        <h3>Display: inline-flex</h3>
+        <div class="demo demo-inline-flex">
+            <span class="item">HTML</span>
+            <span class="item">CSS</span>
+            <span class="item">JavaScript</span>
+        </div>
+    
+        </section>
+
+        <section id="ejercicio2">
+        <h2>2. Dirección y ejes: flex-direction</h2>
+
+        <h3>flex-direction: row</h3>
+        <p>Eje principal: horizontal (→)</p>
+        <div class="direction-demo">
+            <div class="flex-item">Elemento 1</div>
+            <div class="flex-item">Elemento 2</div>
+            <div class="flex-item">Elemento 3</div>
+        </div>
+
+        <h3>flex-direction: column</h3>
+        <p>Eje principal: vertical (↓)</p>
+        <div class="direction-demo direction-column">
+            <div class="flex-item">Elemento 1</div>
+            <div class="flex-item">Elemento 2</div>
+            <div class="flex-item">Elemento 3</div>
+        </div>
+        </section>
+
+        <section id="ejercicio3">
+        <h2>3. Distribución y alineación</h2>
+
+        <h3>justify-content: flex-start</h3>
+        <div class="alignment-demo justify-start">
+            <div class="alignment-item">1</div>
+            <div class="alignment-item">2</div>
+            <div class="alignment-item">3</div>
+        </div>
+
+        <h3>justify-content: space-between</h3>
+        <div class="alignment-demo justify-between">
+            <div class="alignment-item">1</div>
+            <div class="alignment-item">2</div>
+            <div class="alignment-item">3</div>
+        </div>
+
+        <h3>align-items: flex-start</h3>
+        <div class="alignment-demo align-start">
+            <div class="alignment-item">1</div>
+            <div class="alignment-item">2</div>
+            <div class="alignment-item">3</div>
+        </div>
+
+        <h3>align-items: center</h3>
+        <div class="alignment-demo align-center">
+            <div class="alignment-item">1</div>
+            <div class="alignment-item">2</div>
+        <div class="alignment-item">3</div>
+        </div>
+        </section>
+        <section id="ejercicio4">
+            <h2>4. Varias líneas: flex-wrap, align-content y gap</h2>
+            <h3>flex-wrap: nowrap</h3>
+            <div class="wrap-demo wrap-nowrap">
+                <div class="wrap-item">Elemento 1</div>
+                <div class="wrap-item">Elemento 2</div>
+                <div class="wrap-item">Elemento 3</div>
+                <div class="wrap-item">Elemento 4</div>
+                <div class="wrap-item">Elemento 5</div>
+            </div>
+
+            <h3>flex-wrap: wrap</h3>
+            <div class="wrap-demo wrap">
+    <div class="wrap-item">Elemento 1</div>
+    <div class="wrap-item">Elemento 2</div>
+    <div class="wrap-item">Elemento 3</div>
+    <div class="wrap-item">Elemento 4</div>
+    <div class="wrap-item">Elemento 5</div>
+            </div>
+        </section>
+
+        <section id="ejercicio5">
+            <h2>5. Crecimiento y reducción</h2>
+            <h3>flex-grow</h3>
+            <div class="flex-properties-demo grow-demo">
+                <div class="property-item grow-1">grow: 1</div>
+                <div class="property-item grow-2">grow: 2</div>
+                <div class="property-item grow-1">grow: 1</div>
+            </div>
+
+            <h3>flex-shrink</h3>
+            <div class="flex-properties-demo shrink-demo">
+                <div class="property-item shrink-1">shrink: 1</div>
+                <div class="property-item shrink-2">shrink: 2</div>
+                <div class="property-item shrink-1">shrink: 1</div>
+            </div>
+
+            <h3>flex-basis</h3>
+            <div class="flex-properties-demo basis-demo">
+                <div class="property-item basis-small">basis: 100px</div>
+                <div class="property-item basis-large">basis: 200px</div>
+                <div class="property-item basis-small">basis: 100px</div>
+            </div>
+        </section>
+
+        <section id="ejercicio6">
+            <h2>6. Tamaño base y abreviatura flex</h2>
+            <h3>align-content: flex-start</h3>
+            <div class="content-demo content-start">
+                <div class="content-item">1</div>
+                <div class="content-item">2</div>
+                <div class="content-item">3</div>
+                <div class="content-item">4</div>
+                <div class="content-item">5</div>
+                <div class="content-item">6</div>
+            </div>
+
+            <h3>align-content: space-between</h3>
+            <div class="content-demo content-between">
+    <div class="content-item">1</div>
+    <div class="content-item">2</div>
+    <div class="content-item">3</div>
+    <div class="content-item">4</div>
+    <div class="content-item">5</div>
+    <div class="content-item">6</div>
+            </div>
+        </section>
+
+            <section id="ejercicio7">
+            <h2>7. Orden y alineación individual</h2>
+            
+
+            <div class="flex-container">
+                <div class="flex-item">Elemento 1</div>
+                <div class="flex-item">Elemento 2</div>
+                <div class="flex-item">Elemento 3</div>
+            </div>
+            </section>
+
+            <section id="ejercicio8">
+                <h2>8. Layout adaptable de cards</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h2>HTML</h2>
+                        <p>Estructura y contenido de las páginas web.</p>
+                    </article>
+
+                    <article class="card">
+                        <h2>CSS</h2>
+                        <p>Presentación visual y diseño de interfaces.</p>
+                    </article>
+
+                    <article class="card">
+                        <h2>JavaScript</h2>
+                        <p>Interactividad y comportamiento de las aplicaciones web.</p>
+                    </article>
+
+                    <article class="card">
+                        <h2>Accesibilidad</h2>
+                        <p>Interfaces utilizables por todas las personas.</p>
+                    </article>
+                </div>
+               
+            </section>
+    </main>
+
+</body>
+</html>
