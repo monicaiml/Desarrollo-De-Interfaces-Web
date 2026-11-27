@@ -12,4 +12,5 @@
 - [Actividad A1. Box Model](./S2/Actividades/A1-Box-Model)
 - [Actividad A2. Box-sizing](./S2/Actividades/A2-Box-sizing)
 - [Actividad A3. Dimensiones](./S2/Actividades/A3-dimensiones)
+- [Actividad A4. Flexbox Layout](./S2/Actividades/A4-Flexbox)
 - [Actividad A5. Boxifying & box2div](./S2/Actividades/A5-Boxifying)
