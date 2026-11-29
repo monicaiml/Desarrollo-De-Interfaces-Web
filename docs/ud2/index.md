@@ -14,3 +14,4 @@
 - [Actividad A3. Dimensiones](./S2/Actividades/A3-dimensiones)
 - [Actividad A4. Flexbox Layout](./S2/Actividades/A4-Flexbox)
 - [Actividad A5. Boxifying & box2div](./S2/Actividades/A5-Boxifying)
+- [Proyecto 1. Islas Huau-Pei](./S2/Actividades/Proyecto1-Islas-Huau-Pei)

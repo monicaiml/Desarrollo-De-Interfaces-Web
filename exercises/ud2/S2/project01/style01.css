@@ -1,0 +1,49 @@
+body {
+    margin: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.image {
+    flex: 1;
+}
+
+img {
+    width: 100%;
+}
+
+
+.title {
+    background-color: #5268C5;
+    color: white;
+    font-size: 24px;
+    text-align: left;
+    padding: 35px 15px 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+   
+}
+
+.description {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #526B91;
+    line-height: 1.6;
+    padding: 0;
+    margin-top: 0;
+    flex: 2;
+}
+
+.description p {
+    margin: 0;
+}
