@@ -5,8 +5,7 @@ layout: default
 ## 0. Enlace al código fuente
 
 **Enlace:**
-
-El código fuente de mi proyecto se encuentra en el directorio [`exercises/ud2/S2/a7project02/`](../../../../exercises/ud2/S2/A7project02/).
+[Ver código fuente del Proyecto 2 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a7)
 
 **Repositorio en GitHub:**
 
