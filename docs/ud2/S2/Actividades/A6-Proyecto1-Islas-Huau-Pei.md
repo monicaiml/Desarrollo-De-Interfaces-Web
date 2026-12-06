@@ -3,7 +3,7 @@ layout: default
 ---
 # Proyecto 1. Islas Huau-Pei
 
-## 0. Enlace al código fuente
+## 0. Enlace al código fuente 
 
 **Enlace:**
 
@@ -147,6 +147,7 @@ También utilicé `margin-right` para dejar espacio entre ambos elementos y `ove
 El resultado fue una distribución visual similar a la conseguida con Flexbox.
 
 <img src="./img/75.png" alt="Captura 75: prueba de maquetación con Float" width="800">
+
 
 ## 8. Prueba de maquetación con Inline-block
 
