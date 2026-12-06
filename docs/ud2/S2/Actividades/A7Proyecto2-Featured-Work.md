@@ -11,6 +11,10 @@ layout: default
 
 [isamarlop2-ud2-s2-a7](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a7)
 
+## Proyecto publicado
+
+[Ver proyecto publicado en GitHub Pages](https://iesgrao-daw-2627.github.io/isamarlop2-ud2-s2-a7/)
+
 **Mockup original del profesor:**
 
 ![Mockup original del profesor](./img/80.png)
