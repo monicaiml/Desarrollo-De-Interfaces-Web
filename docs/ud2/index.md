@@ -15,5 +15,5 @@
 - [Actividad A4. Flexbox Layout](./S2/Actividades/A4-Flexbox)
 - [Actividad A5. Boxifying & box2div](./S2/Actividades/A5-Boxifying)
 - [Proyecto 1. Islas Huau-Pei](./S2/Actividades/A6-Proyecto1-Islas-Huau-Pei)
-
 - [Proyecto 2. Featured Work](./S2/Actividades/A7Proyecto2-Featured-Work)
+- [Proyecto 3. Growilla](./S2/Actividades/A8-Proyecto-3-Growilla)
