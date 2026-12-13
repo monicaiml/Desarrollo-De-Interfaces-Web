@@ -92,7 +92,7 @@ La pantalla de acceso se organiza mediante una tarjeta central que contiene la m
 
 **Código HTML:**
 
-```html
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -139,7 +139,7 @@ La pantalla de acceso se organiza mediante una tarjeta central que contiene la m
     </div>
 </body>
 </html>
-```
+
 
 ### 2.2. dashboard.html
 
@@ -147,7 +147,7 @@ La vista principal contiene la cabecera, el menú lateral y la zona de contenido
 
 **Código HTML:**
 
-```html
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -224,7 +224,7 @@ La vista principal contiene la cabecera, el menú lateral y la zona de contenido
     </div>
 </body>
 </html>
-```
+
 
 ### 2.3. list.html
 
@@ -232,7 +232,6 @@ El listado de clientes contiene la barra superior, el menú lateral y el área p
 
 **Código HTML:**
 
-```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -323,7 +322,7 @@ El listado de clientes contiene la barra superior, el menú lateral y el área p
     </div>
 </body>
 </html>
-```
+
 
 ### 2.4. detail.html
 
@@ -331,7 +330,7 @@ La vista de detalle organiza los datos personales, las mascotas, las citas y el 
 
 **Código HTML:**
 
-```html
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -462,4 +461,4 @@ La vista de detalle organiza los datos personales, las mascotas, las citas y el 
     </div>
 </body>
 </html>
-```
+

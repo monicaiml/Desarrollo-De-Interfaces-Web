@@ -6,9 +6,9 @@ layout: default
 
 ## 0. Enlaces del proyecto
 
-**Proyecto anterior (A8):**
+**Proyecto A8:**
 
-[Ver código fuente del Proyecto 2 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a8)
+[Ver código fuente del Proyecto 3 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a8)
 
 **Repositorio de implementación (A8):**
 
