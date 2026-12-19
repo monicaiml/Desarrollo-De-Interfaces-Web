@@ -6,6 +6,15 @@ Repositorio de trabajo de la asignatura **Diseño de Interfaces Web**, del ciclo
 
 En este repositorio se recopilan las actividades y los trabajos realizados durante la asignatura, relacionados con el diseño y la creación de interfaces web.
 
+## 🗂️ Proyectos y actividades
+
+Estos son algunos de los proyectos desarrollados durante la asignatura:
+
+- [A1 – Creación de un framework CSS](https://github.com/monicaiml/Framework-CSS)
+- [A7 – Islas Huau Pei](https://github.com/monicaiml/Proyecto-Islas-Huau-Pei-A7)
+- [A8 – Growilla](https://github.com/monicaiml/Growilla)
+- [A9 – PET-VET](https://github.com/monicaiml/PET-VET-DIW-A9)
+
 ## 🐾 Proyecto PET-VET
 
 Como proyecto de referencia, estoy trabajando en **PET-VET**, una propuesta de web para una clínica veterinaria.
@@ -15,3 +24,4 @@ El proyecto se irá desarrollando progresivamente a lo largo de la asignatura, i
 ## 🎯 Objetivo
 
 Aplicar los conocimientos de diseño de interfaces web mediante actividades prácticas y desarrollar progresivamente un proyecto propio, cuidando tanto la presentación visual como la experiencia de usuario.
+
