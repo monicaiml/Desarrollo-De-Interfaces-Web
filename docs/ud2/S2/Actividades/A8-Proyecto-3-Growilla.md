@@ -12,7 +12,7 @@ layout: default
 
 **Repositorio de implementación A8:**
 
-[isamarlop2-ud2-s2-a8](https://github.com/monicaiml/Growilla)
+[Growilla](https://github.com/monicaiml/Growilla)
 
 **Proyecto publicado:**
 

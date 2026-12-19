@@ -9,7 +9,7 @@ layout: default
 
 **Repositorio en GitHub:**
 
-[isamarlop2-ud2-s2-a7](https://github.com/monicaiml/Proyecto-Islas-Huau-Pei-A7)
+[Islas Huau Pei](https://github.com/monicaiml/Proyecto-Islas-Huau-Pei-A7)
 
 ## Proyecto publicado
 

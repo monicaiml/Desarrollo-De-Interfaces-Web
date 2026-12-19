@@ -11,7 +11,7 @@ layout: default
 
 **Repositorio de implementación:**
 
-[Ver código fuente de PET-VET en GitHub](https://github.com/monicaiml/PET-VET-DIW-A9)
+[Ver código fuente de PET-VET-DIW-A9 en GitHub](https://github.com/monicaiml/PET-VET-DIW-A9)
 
 **Proyecto publicado:**
 
