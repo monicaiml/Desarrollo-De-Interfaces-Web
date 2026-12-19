@@ -5,15 +5,15 @@ layout: default
 ## 0. Enlace al código fuente
 
 **Enlace:**
-[Ver código fuente del Proyecto 2 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a7)
+[Ver código fuente del Proyecto 2 en GitHub] https://github.com/monicaiml/Proyecto-Islas-Huau-Pei-A7
 
 **Repositorio en GitHub:**
 
-[isamarlop2-ud2-s2-a7](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a7)
+[isamarlop2-ud2-s2-a7]https://github.com/monicaiml/Proyecto-Islas-Huau-Pei-A7
 
 ## Proyecto publicado
 
-[Ver proyecto publicado en GitHub Pages](https://iesgrao-daw-2627.github.io/isamarlop2-ud2-s2-a7/)
+[Ver proyecto publicado en GitHub Pages]https://monicaiml.github.io/Proyecto-Islas-Huau-Pei-A7/
 
 **Mockup original del profesor:**
 

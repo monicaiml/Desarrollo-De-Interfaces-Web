@@ -7,7 +7,7 @@ layout: default
 
 ## Enlace
 
-El código fuente se encuentra en el directorio [`exercises/ud2/S1/A1-A5/`](https://github.com/iesgrao-daw-2627/isamarlop2-diw/tree/main/exercises/ud2/S1/A1-A5).
+El código fuente se encuentra en el directorio [`exercises/ud2/S1/A1-A5/`]https://github.com/monicaiml/Desarrollo-de-Interfaces-Web/tree/main/exercises/ud2/S1/A1-A5
 
 ## A1. Sintaxis CSS
 

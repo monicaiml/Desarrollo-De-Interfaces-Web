@@ -8,11 +8,11 @@ layout: default
 
 **Repositorio de implementación:**
 
-[Ver código fuente del framework CSS en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s3-a1)
+[Ver código fuente del framework CSS en GitHub]https://github.com/monicaiml/Framework-CSS
 
 **Proyecto publicado:**
 
-[Ver framework CSS en GitHub Pages](https://iesgrao-daw-2627.github.io/isamarlop2-ud2-s3-a1/)
+[Ver framework CSS en GitHub Pages]https://monicaiml.github.io/Framework-CSS/
 
 **Tutorial seguido:**
 
@@ -205,7 +205,7 @@ He probado una imagen dentro de una columna y he reducido el tamaño de la venta
 
 <img src="./img/04-imagen-responsive.png" alt="Imagen adaptándose al ancho disponible" width="800">
 
-## 5. Código final de framework.css
+## 5. Código final de framework.css 
 
 Este es el código completo del framework desarrollado:
 

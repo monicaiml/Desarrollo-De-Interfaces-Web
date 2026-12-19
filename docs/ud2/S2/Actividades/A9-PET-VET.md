@@ -7,17 +7,17 @@ layout: default
 
 **Proyecto A9:**
 
-[Ver código fuente del Actividad 9  en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a9)
+[Ver código fuente del Actividad 9  en GitHub] https://github.com/monicaiml/PET-VET-DIW-A9
 
 **Repositorio de implementación:**
 
-[Ver código fuente de PET-VET en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a9)
+[Ver código fuente de PET-VET en GitHub]https://github.com/monicaiml/PET-VET-DIW-A9
 
 **Proyecto publicado:**
 
-[Ver PET-VET en GitHub Pages](https://iesgrao-daw-2627.github.io/isamarlop2-ud2-s2-a9/)
+[Ver PET-VET en GitHub Pages] https://monicaiml.github.io/PET-VET-DIW-A9/
 
-## 1. Objetivo
+## 1. Objetivo 
 
 En esta actividad he maquetado dos vistas de una aplicación de gestión veterinaria llamada PET-VET:
 
