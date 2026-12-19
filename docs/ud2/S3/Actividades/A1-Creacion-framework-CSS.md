@@ -8,11 +8,11 @@ layout: default
 
 **Repositorio de implementación:**
 
-[Ver código fuente del framework CSS en GitHub]https://github.com/monicaiml/Framework-CSS
+[Ver código fuente del framework CSS en GitHub](https://github.com/monicaiml/Framework-CSS)
 
 **Proyecto publicado:**
 
-[Ver framework CSS en GitHub Pages]https://monicaiml.github.io/Framework-CSS/
+[Ver framework CSS en GitHub Pages](https://monicaiml.github.io/Framework-CSS/)
 
 **Tutorial seguido:**
 

@@ -8,15 +8,15 @@ layout: default
 
 **Proyecto A8:**
 
-[Ver código fuente del Proyecto 3 en GitHub]https://github.com/monicaiml/Growilla
+[Ver código fuente del Proyecto 3 en GitHub](https://github.com/monicaiml/Growilla)
 
 **Repositorio de implementación A8:**
 
-[isamarlop2-ud2-s2-a8](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a8)
+[isamarlop2-ud2-s2-a8](https://github.com/monicaiml/Growilla)
 
 **Proyecto publicado:**
 
-[Ver Growilla en GitHub Pages]https://monicaiml.github.io/Growilla/
+[Ver Growilla en GitHub Pages](https://monicaiml.github.io/Growilla/)
 
 ## 1. Boxifying
 
