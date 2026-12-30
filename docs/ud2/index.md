@@ -22,3 +22,4 @@
 ## Sección 3 (S3)
 
 - [Actividad A1. Creación de un framework CSS](./S3/Actividades/A1-Creacion-framework-CSS)
+- [Actividad A2. Proyecto 2b - CSS Framework](./S3/Actividades/A2-Proyecto-2b-CSS-Framework)
