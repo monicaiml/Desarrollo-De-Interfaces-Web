@@ -6,11 +6,11 @@
 
 **Repositorio de implementación:**
 
-[Ver código fuente del proyecto 2b en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s3-a2)
+[Ver código fuente del proyecto 2b en GitHub](https://github.com/monicaiml/Proyecto-2-Framework-CSS)
 
 **Proyecto publicado:**
 
-[Ver proyecto 2b en GitHub Pages](https://iesgrao-daw-2627.github.io/isamarlop2-ud2-s3-a2/)
+[Ver proyecto 2b en GitHub Pages](https://monicaiml.github.io/Proyecto-2-Framework-CSS/)
 
 **Tutorial seguido:**
 
