@@ -8,7 +8,7 @@
 
 **Proyecto publicado:**
 
-[Ver proyecto A3 en GitHub Pages](https://monicaiml.github.io/Maquetacion-framework-CSS/**?utm_source=chatgpt.com)
+[Ver proyecto A3 en GitHub Pages](https://monicaiml.github.io/Maquetacion-framework-CSS/)
 
 ## 1. Objetivo de la actividad
 
