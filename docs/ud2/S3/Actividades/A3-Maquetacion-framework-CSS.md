@@ -4,11 +4,11 @@
 
 **Repositorio de implementación:**
 
-[Ver código fuente de la actividad A3 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s3-a3)
+[Ver código fuente de la actividad A3 en GitHub](https://github.com/monicaiml/Maquetacion-framework-CSS)
 
 **Proyecto publicado:**
 
-[Ver proyecto A3 en GitHub Pages](https://iesgrao-daw-2627.github.io/isamarlop2-ud2-s3-a3/)
+[Ver proyecto A3 en GitHub Pages](https://monicaiml.github.io/Maquetacion-framework-CSS/**?utm_source=chatgpt.com)
 
 ## 1. Objetivo de la actividad
 
